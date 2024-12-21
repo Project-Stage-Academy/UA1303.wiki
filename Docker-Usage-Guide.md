@@ -30,11 +30,12 @@ $ docker-compose --version
 ```bash
 $ git clone <your_project_link>
 ```
-2. Then move to the cloned repo, use next command:
+2. Create .env file. Use .env.example to get needed fields
+3. Then move to the cloned repo, use next command:
 ```bash
 $ cd <your_project>
 ```
-3. Now, time to up your app! Use next command:
+4. Now, time to up your app! Use next command:
 ```bash
 $ docker-compose up --build
 ```
