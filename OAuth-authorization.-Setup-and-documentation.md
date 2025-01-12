@@ -1,3 +1,48 @@
 **Set Up**
 
+Current version of FORUM app supports Google and Github social authentication.
+
+1) **Get google and github OAuth clientID and SecretKey.** Or generate you own.
+Add social auth keys to your .env file for the backend.
+
+```
+GOOGLE_OAUTH_CLIENT_ID =
+GOOGLE_OAUTH_CLIENT_SECRET =
+
+GITHUB_OAUTH_CLIENT_ID =
+GITHUB_OAUTH_CLIENT_SECRET =
+```
+
+2) **Start your application** and go to 127.0.0.1:800/admin in browser
+
+3) **Use your credentials to login** OR create a superuser (optional)
+
+4) **Find "Applications"** under "DJANGO OAUTH TOOLKIT" section and hit "+Add" button
+<img width="960" alt="Screenshot 2025-01-12 at 23 28 22" src="https://github.com/user-attachments/assets/1928d66a-265e-470c-b1ef-4941aec69d14" />
+
+
+5) **Make configuration for you application** :
+> [!CAUTION]
+> DO NOT SAVE APPLICATION AT THIS POINT.
+
+```
+Client id: do not change
+User: 1
+Redirect uris: leave blank
+Post logout redirect uris: leave blank
+Client type: Public
+Authorization grant type: Resource owner password-based
+Client secret: do not change
+Has client secret: remove checkbox
+Name: add any name (optional)
+```
+
+6) **COPY Client id BEFORE saving the application.** And set env. variable for frontend in frontend/.env file
+
+```
+REACT_APP_SOCIALAUTH_CLIENT_ID= <your generated client id>
+```
+
+7) **Save the application now.**
+
 **How it works**
