@@ -3,7 +3,7 @@
 Current version of FORUM app supports Google and Github social authentication.
 
 1) **Get google and github OAuth clientID and SecretKey.** Or generate you own.
-Add social auth keys to your .env file for the backend.
+Add social auth keys to your `.env` file for the backend.
 
 ```
 GOOGLE_OAUTH_CLIENT_ID =
@@ -11,6 +11,13 @@ GOOGLE_OAUTH_CLIENT_SECRET =
 
 GITHUB_OAUTH_CLIENT_ID =
 GITHUB_OAUTH_CLIENT_SECRET =
+```
+
+Add social clientID keys for your react app in `frontend/.env` file
+
+```
+REACT_APP_GOOGLE_CLIENT_ID=
+REACT_APP_GITHUB_CLIENT_ID=
 ```
 
 2) **Start your application** and go to 127.0.0.1:800/admin in browser
