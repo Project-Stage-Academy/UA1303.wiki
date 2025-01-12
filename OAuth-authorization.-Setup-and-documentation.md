@@ -44,7 +44,7 @@ Has client secret: remove checkbox
 Name: add any name (optional)
 ```
 
-6) **COPY Client id BEFORE saving the application.** And set env. variable for frontend in frontend/.env file
+6) **COPY Client id BEFORE saving the application.** And set env variable for frontend in `frontend/.env` file
 
 ```
 REACT_APP_SOCIALAUTH_CLIENT_ID= <your generated client id>
