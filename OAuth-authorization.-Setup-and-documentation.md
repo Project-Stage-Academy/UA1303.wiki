@@ -45,4 +45,6 @@ REACT_APP_SOCIALAUTH_CLIENT_ID= <your generated client id>
 
 7) **Save the application now.**
 
+Configuration is done. Now you can do social login from your frontend.
+
 ## How it works
