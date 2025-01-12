@@ -2,7 +2,7 @@
 
 Current version of FORUM app supports Google and Github social authentication.
 
-1) **Get google and github OAuth clientID and SecretKey.** Or generate you own.
+1) **Get google and github OAuth `clientID` and `SecretKey`.** Or generate you own.
 Add social auth keys to your `.env` file for the backend.
 
 ```
