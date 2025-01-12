@@ -1,4 +1,4 @@
-**Set Up**
+## Set Up
 
 Current version of FORUM app supports Google and Github social authentication.
 
@@ -45,4 +45,4 @@ REACT_APP_SOCIALAUTH_CLIENT_ID= <your generated client id>
 
 7) **Save the application now.**
 
-**How it works**
+##How it works
