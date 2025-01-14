@@ -20,7 +20,7 @@ REACT_APP_GOOGLE_CLIENT_ID=
 REACT_APP_GITHUB_CLIENT_ID=
 ```
 
-2) **Start your application** and go to 127.0.0.1:800/admin in browser
+2) **Start your application** and go to 127.0.0.1:8000/admin in browser
 
 3) **Use your credentials to login** OR create a superuser (optional)
 
